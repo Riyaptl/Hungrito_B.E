@@ -13,7 +13,8 @@ app.use(express.json())
 app.use(express.urlencoded({ extended: true }));
 
 const allowedOrigins = [
-  
+    "https://hungrito-f-jvoww0m5a-riya-patels-projects-c855bf2c.vercel.app",
+  "https://hungrito-f-e.vercel.app/",
   "http://localhost:3000",
 ];
 
